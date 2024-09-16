@@ -19,6 +19,7 @@ test('push single item', () => {
   const result = source.push2(4);
 
   expect(source)
+
     .toEqual([0, 1, 2, 3, 4]);
 
   expect(result)
@@ -41,9 +42,11 @@ test('push no items', () => {
   const result = source.push2();
 
   expect(source)
+
     .toEqual([0, 1, 2, 3]);
 
   expect(result)
+
     .toBe(4);
 });
 
@@ -52,8 +55,10 @@ test('push an array', () => {
   const result = source.push2([4, 5, 6]);
 
   expect(source)
+
     .toEqual([0, 1, 2, 3, [4, 5, 6]]);
 
   expect(result)
+
     .toBe(5);
 });
